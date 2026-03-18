@@ -1,0 +1,18 @@
+{
+  "name": "toggle-connectivity",
+  "displayName": "Toggle Pixel Connectivity",
+  "version": "1.0.0",
+  "author": "LinChengqiu",
+  "publisher": "LinChengqiu",
+  "license": "MIT",
+  "categories": [
+    "Scripts"
+  ],
+  "contributes": {
+    "scripts": [
+      {
+        "path": "./extension.lua"
+      }
+    ]
+  }
+}
